@@ -4,8 +4,8 @@ organize ini untuk pengembangan palakrama & sebagai konsistensi di setiap modul/
 ## repositoris (Update: 11202026)
 | repositories | versi | type/project |  port | status |
 | :--- | :---: | :---: | :---: |  :---: |
-| [palakrama](https://github.com/palakrama/palakrama) | v0.88.0 | service | `3000` | `ok` |
 | [palakrama mobile](https://github.com/palakrama/palakrama-mobile) | - | app | - | `ok` |
+| [palakrama](https://github.com/palakrama/palakrama) | v0.88.0 | service | `3000` | `ok` |
 | [admin](https://github.com/palakrama/admin) | v0.25.1 | service | `3001` | `ok` | 
 | [invitation](https://github.com/palakrama/invitation) | v34.4.0 | packages | `include` | [![Templates CI](https://github.com/palakrama/templates/actions/workflows/ci.yml/badge.svg)](https://github.com/palakrama/templates/actions/workflows/ci.yml) | V | 
 | [ui](https://github.com/palakrama/ui) | v0.46.0 | packages | `include` | `ok` | 
