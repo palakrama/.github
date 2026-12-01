@@ -21,7 +21,7 @@ organize ini untuk pengembangan palakrama & sebagai konsistensi di setiap modul/
 | [blog](https://github.com/palakrama/blog) | v0.6.2 | service | `8086` | [![Go Status](https://github.com/palakrama/blog/actions/workflows/go.yml/badge.svg)](https://github.com/palakrama/blog/actions/workflows/go.yml) | 
 | [media](https://github.com/palakrama/media) | v0.8.1 | service | `8087` | [![Go Status](https://github.com/palakrama/media/actions/workflows/go.yml/badge.svg)](https://github.com/palakrama/media/actions/workflows/go.yml) | 
 | [comment](https://github.com/palakrama/comment) | v0.6.0 | service | `8088` | [![Go CI](https://github.com/palakrama/comment/actions/workflows/go.yml/badge.svg)](https://github.com/palakrama/comment/actions/workflows/go.yml) |
-
+| [gateway](https://github.com/palakrama/gateway) | - | service | - | `ok` |
 
 ## kata-kata penyemangat
 lakukan apa yang kamu mulai, buktikan apa yang selama ini kamu inginkan sampai terwujud. wes pokok e Bismillah
