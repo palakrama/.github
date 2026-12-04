@@ -1,6 +1,3 @@
-# palakrama
-organize ini untuk pengembangan palakrama & sebagai konsistensi di setiap modul/service, alur project dari beberapa service/packages berada [disini](https://github.com/orgs/palakrama/projects/15). untuk proses pengembangan code diawali dengan struktur monolit di dalam service utama sampai menyentuh kestabilan yang di tentukan, assets dari palakrama backup [disini](https://github.com/palakrama/assets).
-
 ## repositoris (Update: 11202026)
 | repositories | versi | type/project |  port | status |
 | :--- | :---: | :---: | :---: |  :---: |
@@ -23,13 +20,10 @@ organize ini untuk pengembangan palakrama & sebagai konsistensi di setiap modul/
 | [comment](https://github.com/palakrama/comment) | v0.6.0 | service | `8088` | [![Go CI](https://github.com/palakrama/comment/actions/workflows/go.yml/badge.svg)](https://github.com/palakrama/comment/actions/workflows/go.yml) |
 | [gateway](https://github.com/palakrama/gateway) | - | service | `8089` | `ok` |
 
-## kata-kata penyemangat
-lakukan apa yang kamu mulai, buktikan apa yang selama ini kamu inginkan sampai terwujud. wes pokok e Bismillah
-
 <table width="100%">
    <tr>
       <td align="center" valign="top">
-         github | dbeaver | archlinux | nvim | go | postgresql | tailwind | cloudflared | python | xfce4 | html | typescript | jsx
+         github | dbeaver | archlinux | nvim | go | postgresql | tailwind | cloudflared | python | xfce4 | html | typescript | jsx | claude
       </td>
    </tr>
 </table>
